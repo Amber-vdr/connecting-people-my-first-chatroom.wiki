@@ -1,1 +1,1 @@
-De website staat online via Adaptable. Die kan je hier vinden: [Chatroom Vini Mini](https://dust-chatroom.up.railway.app/)
+De website staat online via Adaptable. Die kun je hier vinden: [Chatroom Vini Mini](https://dust-chatroom.up.railway.app/)
